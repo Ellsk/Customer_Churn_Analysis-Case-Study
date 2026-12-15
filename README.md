@@ -149,8 +149,8 @@ California stands out at **63.2%** churn, but with only 68 customers. Treat this
 
 ## About Me
 
-I'm **[Your Name]**, an IT graduate (University of Ghana) building a career in data analytics. I enjoy turning messy data into clear recommendations.
+I'm **[Elliot Kumedzro]**, an IT graduate (University of Ghana) building a career in data analytics. I enjoy turning messy data into clear recommendations.
 
-- LinkedIn: [your link]
+- LinkedIn: [www.linkedin.com/in/elliot-kumedzro-b6570a205]
 - GitHub: [github.com/Ellsk](https://github.com/Ellsk)
-- Open to freelance projects and remote analyst roles: [your email]
+- Open to freelance projects and remote analyst roles: [kumedzroelliot30@gmail.com]
